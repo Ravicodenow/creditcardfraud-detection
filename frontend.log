@@ -1,0 +1,102 @@
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://0.0.0.0:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+2025-10-07 11:39:07.272 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-07 11:39:10.148 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-07 11:39:10.263 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-07 11:39:36.218 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+  Stopping...
+Traceback (most recent call last):
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/frontend/../venv/bin/streamlit", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/cli.py", line 237, in main_run
+    _main_run(target, args, flag_options=kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/cli.py", line 279, in _main_run
+    bootstrap.run(file, is_hello, args, flag_options)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/bootstrap.py", line 332, in run
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 712, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 2004, in _run_once
+    event_list = self._selector.select(timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/selectors.py", line 548, in select
+    kev_list = self._selector.control(None, max_ev, timeout)
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/bootstrap.py", line 42, in signal_handler
+    server.stop()
+    ~~~~~~~~~~~^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/server/server.py", line 509, in stop
+    cli_util.print_to_cli("  Stopping...", fg="blue")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/cli_util.py", line 35, in print_to_cli
+    click.secho(message, **kwargs)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/termui.py", line 684, in secho
+    return echo(message, file=file, nl=nl, err=err, color=color)
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/utils.py", line 322, in echo
+    file.flush()
+    ~~~~~~~~~~^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/bootstrap.py", line 42, in signal_handler
+    server.stop()
+    ~~~~~~~~~~~^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/web/server/server.py", line 509, in stop
+    cli_util.print_to_cli("  Stopping...", fg="blue")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/streamlit/cli_util.py", line 35, in print_to_cli
+    click.secho(message, **kwargs)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/termui.py", line 684, in secho
+    return echo(message, file=file, nl=nl, err=err, color=color)
+  File "/Users/ravikumar/Desktop/CreditCardFraudDetectionApp/venv/lib/python3.13/site-packages/click/utils.py", line 322, in echo
+    file.flush()
+    ~~~~~~~~~~^^
+RuntimeError: reentrant call inside <_io.BufferedWriter name='<stdout>'>
